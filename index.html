@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html>
+
+<!-- ### head ### -->
+<head>
+
+	<title>Shawn Huang</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<link type="text/css" rel="stylesheet" href = "styles.css">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+</head>
+
+<!-- ### body ### -->
+<body onload="setSong()">
+	<div class="sidenav"> <!-- side navigation -->
+		<img src="./css/logo2.png" width="150px" height="100px">
+		<h3>只在此山中，雲深不知處</h3>
+		<div class="bt-group2">
+			<a href="./JAVA_Tutorials/java.html"><button>Java</button></a>
+			<a href="./PythonTutorialHtml/PythonIndex.html"><button>Python</button></a>
+			<a href="./Cpp/c1.html"><button>C++</button></a>
+			<a href="./Go/go1.html"><button>Go</button></a>
+			<a href="./Ruby/Ruby_1.html"><button>Ruby</button></a>
+			<a href="./Ring/Ring_1.html"><button>Ring</button></a>
+			
+			<a href="./html/html1.html"><button>HTML</button></a>
+			<a href="./css/cssIndex.html"><button>CSS</button></a>
+			<a href="./JavaScript/js1.html"><button>JavaScript</button></a>
+			<a href="./Bootstrap/Bootstrap1.html"><button>Bootstrap</button></a>
+			<a href="./JQuery/JQuery1.html"><button>JQuery</button></a>
+			<a href="./JQuery/JQuery1.html#angularintro"><button>AngularJS</button></a>
+			
+			<a href="./TypeScript/TypeScript1.html"><button>TypeScript</button></a>
+			
+			<a href="./PHP/php1.html"><button>PHP</button></a>
+			<a href="./Nodejs/Nodejs1.html"><button>Node.js</button></a>
+			
+			<a href="./App/app1.html"><button>APP</button></a>
+			
+		</div>
+		
+		<hr>
+		
+		<div class="bt-group">
+		<a href="http://www.engr.wisc.edu/department/civil-environmental-engineering/">
+			<button>
+			UW - Madison CEE
+			</button>
+		</a>
+		<a href="http://www.civil.ncku.edu.tw/">
+			<button>
+			成大土木系
+			</button>
+		</a>
+		<a href="http://www.ce.ntu.edu.tw/">
+			<button>
+			台大土木系
+			</button>
+		</a>
+		<hr>
+
+		<h2>聽首歌</h2>
+		<ul>
+			<li><a id="song1"></a></li>
+			<li><a id="song2"></a></li>
+			<li><a id="song3"></a></li>
+			<li><a id="song4"></a></li>
+			<li><a id="song5"></a></li>
+			<li><a id="song6"></a></li>
+		</ul>
+		
+		<br><br>
+		&copy; 2018 by <a href="mailto:shanhuen@nkust.edu.tw">Shawn Huang</a>
+		<br>
+		Last Updated: <span id="lastModifiedTime">2018.5.27</span>
+			<script>
+				var d = new Date(document.lastModified);
+				document.getElementById("lastModifiedTime").innerHTML = (d.getMonth()+1)+"/"+d.getDate()+"/"+d.getFullYear();
+			</script>
+		</div>
+		
+	</div> <!-- side navigation -->
+	
+	<div class="main">
+	
+		<nav id="navbar"> <!-- navigation bar on TOP -->
+			<ul>
+				<li><a href="#"><i class="fa fa-university" aria-hidden="true"></i></a>
+					<ul>
+						<li><a href="http://www.nkust.edu.tw" target="_blank"><button>高科大</button></a></li>
+						<li><a href="http://www.nkfust.edu.tw" target="_blank"><button>第一校區</button></a></li>
+						<li><a href="http://logistics.nkust.edu.tw/" target="_blank"><button>運籌管理系</button></a></li>
+						<li><a href="http://www2.nkust.edu.tw/~translab" target="_blank"><button>運輸實驗室</button></a></li>
+					</ul>
+				</li>
+				
+				<li><a href="#" id="navCourses"><i class="fa fa-graduation-cap" aria-hidden="true"></i></a>
+					<ul id="courses">
+						<li><a href = "./PythonTutorialHtml/PythonIndex.html"><button>程式I</button></a></li>
+						<li><a href = "./PythonTutorialHtml/PythonIndex.html#linkedlist"><button>程式II</button></a></li>
+						<li><a href = "./GroundTransport/groundTransport1.html"><button>陸運管理</button></a></li>
+						<li><a href = "./DistributionManagement/dm1.html"><button>配送管理</button></a></li>
+						<li><a href = "./TransTech/transtech1.html"><button>運輸軟體</button></a></li>
+					</ul>
+				</li>
+				
+				<li><a href="#" id="navCourses">|</a>			
+				
+				<li><a href="#" id="navProgramming"><i class="fa fa-code" aria-hidden="true"></i></a>
+					<ul id="programs">
+						<li><a href="./JAVA_Tutorials/java.html"><button>Java</button></a></li>
+						<li><a href="./PythonTutorialHtml/PythonIndex.html"><button>Python</button></a></li>
+						<li><a href="./Cpp/c1.html"><button>C++</button></a></li>
+						<li><a href="./Go/go1.html"><button>Go</button></a></li>
+						<li><a href="./Ruby/Ruby_1.html"><button>Ruby</button></a></li>
+						<li><a href="./Ring/Ring_1.html"><button>Ring</button></a></li>
+					</ul>
+				</li>
+				
+				
+				<li><a href="#" id="navProgramming"><i class="fa fa-desktop" aria-hidden="true"></i></a>
+					<ul id="frontend">
+						<li><a href="./html/html1.html"><button>HTML</button></a></li>
+						<li><a href="./css/cssIndex.html"><button>CSS</button></a></li>
+						<li><a href="./JavaScript/js1.html"><button>JavaScript</button></a>
+							<!-- <ul> -->
+								<!-- <li><a href="#"><button>JQuery</button></a></li> -->
+								<!-- <li><a href="#"><button>AngularJS</button></a></li> -->
+							<!-- </ul> -->
+						</li>
+						<li><a href="./Bootstrap/Bootstrap1.html"><button>Bootstrap</button></a></li>
+						<li><a href="./JQuery/JQuery1.html"><button>JQuery</button></a></li>
+						
+						<li><a href="./JQuery/JQuery1.html#angularintro"><button>AngularJS</button></a></li>
+						
+						<li><a href="./TypeScript/TypeScript1.html"><button>TypeScript</button></a></li>
+					
+					</ul>
+				</li>
+				
+				<li><a href="#" id="navProgramming"><i class="fa fa-server" aria-hidden="true"></i></a>
+					
+					<ul id="backend">
+						<li><a href="./PHP/php1.html"><button>PHP</button></a></li>
+						<li><a href="./Nodejs/Nodejs1.html"><button>Node.js</button></a></li>
+						<li><a href="./Django/Django.html"><button>Django</button></a></li>
+					</ul>
+				</li>
+				<li><a href="./App/app1.html"><i class="fa fa-mobile"  style="font-size:115%;"></i></a>
+					<ul>
+						<li><a href="./App/app1.html"><button>APP</button></a></li>
+					</ul>
+				</li>
+				
+				<li><a href="#" id="navCourses">|</a>
+				
+				<li><a href="#"><i class="fa fa-pencil-square-o" aria-hidden="true"></i></a>
+					<ul>
+						<li><a href="./Essay/essay.html"><button>隨筆</button></a></li>
+					</ul>
+				</li>
+				
+			</ul>
+		</nav> <!-- navigation bar on TOP -->
+
+		<!-- main content -->
+		<div>
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/yUROr8oQZWw" title="【薪資停滯‧失落的20年】追不上的物價漲幅...躲不過的薪資負成長風暴" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/SRluPh8hwSA" title="月賺多少是菁英？比對29萬筆薪資資料 世代薪水大公開｜十點不一樣20210804" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/YjIYxCDXYq4" title="年輕人難以擺脫「低薪」 身陷貧困世代危機｜十點不一樣20220816" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/3CY3V3u7tFo" title="歹命啦! 年輕人起薪拉抬不起來 加薪成奢求｜薪資停滯‧失落的20年" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/es8iuytlp3k" title="全亞洲青年都想「躺平」? 日韓低薪困境看不見終點｜薪資停滯‧失落的20年" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/2K5sZdJitbQ" title="窮者更窮 富者更富! 全台加速轉向「L型社會」｜十點不一樣20220715" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="640" height="360" src="https://www.youtube.com/embed/wEtSsApAFD8" title="【貧富差距】Ｍ型社會 一個台灣不同世界｜華視新聞雜誌EP2329單元5 2022.08.26" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/mrZsks3ZsEs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/T1n4HkpSjjQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/TTS0ZfFfkoM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/7dbx22Xaf50" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/H0RK0nFQoQE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/i0d4VzWcLyo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/xrlUCbw5x_Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		</div>
+
+
+	</div>
+
+	<script src="setSong.js"></script>
+</body>
+</html>
+	

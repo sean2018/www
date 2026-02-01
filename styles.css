@@ -1,0 +1,836 @@
+*{
+	box-sizing: border-box;
+}
+
+body{
+	background:snow ;
+	font-family: 標楷體, Helvetica;
+	/* height:100%; */
+}
+
+/*********** sidenav ***********/
+div.sidenav{
+	position: fixed;
+	left: 0px;
+	top: 0px;
+	background: black;
+	width: 200px;
+	height: 100%;
+	/* z-index: 1; */
+	overflow-x: hidden;
+	color: white;
+}
+
+/* bt-group */
+div.sidenav .bt-group button{
+	background: #000;
+	color: yellow;
+	width: 100%;
+	font-size: 95%;
+	border: none;
+	text-align: left;
+	padding-left: 15px;
+	padding-bottom: 2.5px;
+	padding-top: 2.5px;
+}
+
+div.sidenav .bt-group button:hover{
+	background: gray;
+	color: white;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+/* bt-group2 */
+div.sidenav .bt-group2 button{
+	background: #000;
+	color: #ffebcd;
+	width: 100%;
+	font-size: 95%;
+	border: none;
+	text-align: left;
+	padding-left: 15px;
+	padding-bottom: 2.5px;
+	padding-top: 2.5px;
+}
+
+div.sidenav .bt-group2 button:hover{
+	background: #aaa;
+	color: snow;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+.chapter{
+	list-style-type: circle;
+	color: #00ffff;
+}
+
+div.sidenav ul li.active{
+	list-style-type: square;
+	pointer-events: none;
+	color: red; 
+}
+
+li.inactive{
+	list-style-type: circle; 
+	color: MediumPurple;
+}
+
+/* a.active{
+	pointer-events:none;
+} */
+
+
+/* for logo */
+div.sidenav img{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+div.sidenav a{
+	text-decoration: none;
+	color:goldenrod;
+}
+
+div.sidenav a:visited{
+	color: #ffe4c4;
+}
+
+
+/*********** navbar 下拉選單 ***********/
+
+#navbar{
+	position: fixed;
+	left: 200px;
+	top: 0px;
+	background:#000;
+	text-align: left;
+	width: 100%;
+	height: 30px;
+	line-height: 30px;
+	border-bottom: 3px solid snow;
+}
+
+#navbar a{
+	color: snow;
+	text-decoration: none;
+	padding-left: 20px;
+	font-size: 100%;
+}
+
+#navbar a:hover{
+	color: rgb(243, 188, 7);
+}
+
+#navbar ul{
+	list-style-type:none;
+	margin:0;
+	padding:0;
+}
+
+#navbar>ul>li{
+	display:inline-block;
+	position: relative;
+}
+
+#navbar ul li ul{ /* dropdown manu */
+	position:absolute;
+	top: 30px;
+	left: 5px;
+	width:100px;
+	background: black;
+	padding: 0px;
+	z-index: 2;
+}
+
+#navbar ul li ul li{
+	margin:0px;
+	padding:0px;
+	border: 1px solid silver;
+}
+
+#navbar ul li ul li a{
+	margin:0px;
+	padding-left:0px;
+	width:100%;
+	/* font-size:90%; */
+}
+
+
+#navbar ul li ul li a button{
+	width:inherit;
+	height: inherit;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border: none;
+    text-align: left;
+    /* border:1px solid red; */
+}
+#navbar button:hover{
+    background:gold;
+    color:blue;
+}
+
+#navbar ul li ul{
+	display: none;
+}
+
+#navbar>ul>li:hover ul{
+	display:block;
+    z-index: 3;
+}
+
+
+
+
+
+/*********** navbar 下拉選單 ***********/
+
+/*********** main ***********/
+
+div.main{
+	/*Margin For the nave bar*/
+	position: relative;
+	top: 20px;
+	/* left: -5px; */
+	/* right: 5000px; */
+	/*Margin For the nave bar*/
+	margin-left: 195px;
+	/* padding-left: -10px; */
+	height: 100%;
+}
+
+.main div{
+	background: #000;
+	font-size: 120%;
+	padding: 15px;
+	margin: 3px 0px;
+	color: white;
+    /* width: 100%; */
+}
+
+/* .main>div a{
+	text-decoration: none;
+	color: #ffe4c4;
+}
+
+.main>div a:visited{
+	color: coral;
+}
+
+/*********** main a ***********/
+.main a{
+	text-decoration: none;
+    color: #ffe4c4;
+}
+.main a:link{
+	color: GreenYellow;
+}
+
+.main a:visited{
+	color: LightSalmon  ;
+}
+.main a:hover{
+	color: snow;
+}
+
+.main ul{
+	list-style-type:none;
+	list-style-position:outside;
+	margin: 10px 0px;
+	padding: 0px 10px; 
+	color: LightGoldenRodYellow ;
+}
+
+
+/*********** text ***********/
+h1{
+	text-align: center;
+	font-size: 2em;
+	font-family: 標楷體, Elephant, Aharoni;
+	color: snow;
+}
+
+/* for songs */
+h2{
+	text-align: center;
+	font-size: 110%;
+	color: magenta;
+	margin-top:25px;
+}
+
+/* for logo slogan */
+.sidenav>h3{
+	text-align:center;
+	font-size: 50%;
+}
+
+h4{
+	text-align:center;
+	font-size: 100%;
+	font-family: Elephant, Aharoni;
+	color: white;
+}
+h5{
+	text-align:center;
+	font-size: 50%;
+	font-family: 仿宋體, 標楷體, Kalinga;
+	color: snow;
+}
+
+.h7{
+	color: Ivory;
+	font-weight: bold;
+}
+
+.h8{
+	color: Khaki;
+	font-weight: bold;
+}
+
+.h9{
+	color: black  ;
+	background: snow;
+}
+
+.h10{
+	color: Magenta;
+}
+
+
+h11{
+	font-size:120%;
+	font-family: Vijaya;
+	color: Chartreuse;
+}
+
+h12{
+	color:snow;
+	font-family:標楷體;
+}
+
+h13{
+	color:GreenYellow ;
+	font-family:標楷體;
+	font-weight: bold;
+}
+
+.h18{
+	color: lightgreen;
+}
+
+.h19{
+	color: FireBrick;
+	font-weight: bold;
+}
+
+.h20{
+	color: DodgerBlue;
+	font-weight: bold;
+}
+
+
+/* from javascript page */
+
+/***********Content***********/
+
+.list>li:nth-child(even){
+	color: #a0dff3;
+}
+
+.list>li:nth-child(odd){
+	color: tomato;
+
+}
+
+.list>li:hover{
+	color: blue;
+	background: #888;
+}
+
+.list2>li:nth-child(even){
+	color: white;
+	/* background: tomato; */
+}
+
+.list2>li:nth-child(odd){
+	color: silver;
+	/* background: lime; */
+}
+
+/* img{*/
+	/*將圖置中
+	display: block;*/
+	/*margin: auto;
+} */
+
+.main img{
+	margin: 20px 0px;
+}
+
+
+/***********JQuery***********/
+.container{
+	display: flex;
+	height: 80px;
+}
+
+/***********PHP***********/
+
+
+
+
+/***********Python***********/
+
+.main h3{
+	text-align:center;
+	font-size: 150%;
+	font-family: 標楷體, Kalinga;
+	color: Orange ;
+}
+
+div.arithmetic{
+	background-color:lightgrey;
+}
+div.function{
+	background-color:lightgrey;
+	color:red;
+}
+div.flow{
+	color:red;
+	border-style:groove;
+	border-color:black;
+	padding:1em;
+}
+
+/* .main .randomFooter{
+	padding: 5px 0px;
+	font-size: 100%;
+	text-align: center;
+} */
+
+/* .main p{
+	
+	padding: 10px;
+	border-style:outset;
+	background: black;
+	color:white;
+} */
+
+
+p.des{
+	border-color:LightSalmon ;
+	background: Moccasin;
+	color: red;
+	font-weight: bold;
+}
+
+p.sub{
+	color:Magenta;
+	padding-left:2em;
+}
+
+p.example{
+	background: Aquamarine  ;
+	color: blue;
+}
+
+article.example{
+	border-style:outset;
+	background: Aquamarine  ;
+	color: blue;
+	padding: 10px;
+}
+
+article.instance{
+	border-style:outset;
+	background: snow;
+	color: black;
+	padding: 5px;
+}
+
+article.instance a:hover{
+	color: brown;
+	background: silver;
+}
+article.instance a:visited{
+	color: blue;
+}
+article.instance a:link{
+	color: blue;
+}
+article.instance a:active{
+	color: blue;
+}
+
+.main ul.recap{
+	margin-top: 20px;
+}
+
+.main ul.recap span{
+	color: Yellow  ;
+	font-weight:bold;
+	font-size:1.2em;
+}
+.main ul.recap li{
+	color: OldLace;
+	margin: 5px 0px;
+}
+
+.olx{
+	color: DarkViolet;
+	list-style-type: lower-roman;
+	margin-left: 20px;
+}
+
+table.tableContents{
+	width:100%;
+}
+table.tableContents td{
+	border: 1px solid olive;
+	padding: 0px 0px 0px 10px;
+	color: black;
+}
+table.tableContents tr:hover{
+	background: lightgrey;
+}
+
+table.tables{
+	width:100%;
+	margin:20px 0px;
+	border: 2px solid magenta;
+}
+
+table.tables td{
+	width: 70%;
+	
+}
+
+
+table.tablew{
+	border: 5px solid LawnGreen;
+	margin: 20px 0px;
+	width: 100%;
+}
+table.tablew th{
+	border: 1px groove tomato;
+	padding: 0px 0px 0px 10px;
+	color: DodgerBlue  ;
+	font-weight: 300%;
+}
+table.tablew td{
+	border: 1px groove tomato;
+	padding: 0px 0px 0px 10px;
+	color: BurlyWood ;
+}
+
+.tablex tr:nth-child(even){
+	background:DarkSlateGray;
+}
+.tablex tr:nth-child(odd){
+	background:black;
+}
+.tablex tr:hover{
+	background:Navy;
+	color: OrangeRed;
+	font-weight: bold;
+	cursor:pointer;
+}
+
+.tablexRuby{
+	width:100%;
+}
+
+.tablexRuby th{
+	border: 1px solid snow;
+	color: gold;
+}
+
+.tablexRuby tr:hover{
+	color: OrangeRed;
+	font-weight: bold;
+	cursor:pointer;
+}
+
+
+table.tabley{
+	border: 5px double lime;
+	outline: 3px solid blue;
+	margin: 20px 0px;
+	width: 100%;
+}
+table.tabley th{
+	border: 1px solid Chocolate ;
+	padding: 0px 0px 0px 10px;
+	color: LemonChiffon;
+	font-weight: 300%;
+}
+table.tabley td{
+	border: 1px solid Chocolate ;
+	padding: 0px 10px 0px 10px;
+	color: CornflowerBlue;
+}
+
+table.tablez{
+	margin: 20px 0px;
+}
+
+table.tablez th, td{
+	border: 1px solid snow;
+	padding-left: 10px;
+	font-weight: bold;
+	
+}
+
+/*
+<!--Style for table-->
+table,th,td{
+	border:1px solid black;
+	border-collapse: collapse;
+	color:RoyalBlue   ;
+}
+
+<!--th,td{padding:1px;}-->
+*/
+table.operator{border-spacing: 3px;}
+table.operator tr:nth-child(even){background-color:#eee;}
+table.operator tr:nth-child(odd){background-color:#fff;}
+table.operator td:nth-child(even){color:brown}
+table.operator td:nth-child(odd){color:Magenta}
+table.operator th{color:blue;}
+
+table.operatorRuby{border-spacing: 3px; width:100%;}
+table.operatorRuby td:nth-child(even){color:snow}
+table.operatorRuby td:nth-child(odd){color:Magenta}
+table.operatorRuby th{color:blue;}
+table.operatorRuby td:hover{color: lime;}
+
+
+table caption{
+	color: CornflowerBlue;
+	font-weight: bold;
+}
+
+
+
+/*sticky nav bar*/
+/* #navbar>nav{
+	background: black;
+	text-align: left;
+	position: sticky;
+	top: 30px;
+	margin-left: 100px;
+    z-index:1;
+	border: 1px solid red;
+    
+}
+
+#navbar>nav>a{
+	padding:0px 5px;
+    color: gold;
+}
+
+#navbar>nav>a:last-child{
+	border-right: none;
+} */
+/*sticky nav bar*/
+
+
+/* .pythons{
+	position: relative;
+	top: 45px;
+} */
+/* .courses{
+	position: relative;
+	top: 45px;
+} */
+
+hr.xhr{
+	border-color: tomato;
+}
+
+hr.yhr{
+	border-color: lightgreen;
+}
+
+hr.zhr{
+	border-color: lightblue;
+}
+
+/* .pythons{
+	position: relative;
+	top: 70px;
+} */
+/* .courses{
+	position: relative;
+	top: 70px;
+} */
+
+
+/* Scroll up  button
+
+.scroll-top {
+  width: 75px;
+  height: 75px;
+  position: fixed;
+  bottom: 25px;
+  right: 20px;
+  
+  display: none;
+}
+.scroll-top i {
+  display: inline-block;
+  color: #fff;
+}
+*/
+
+/* .scroll-top {
+  
+  width: 40px;
+  height: 40px;
+  border-radius:50%;
+  cursor: pointer;
+  
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: transparent;
+  display: none;
+} */
+/* .scroll-top i {
+
+  display: inline-block;
+  color: #fff;
+  
+  font-size: 2em;
+}
+.scroll-top:focus{
+	outline-style: none;
+}
+.scroll-top:hover{
+	border-color: white;
+	
+	background: snow;
+}
+
+.scroll-top:hover i{
+	color: black;
+} */
+
+/*Web Scraping*/
+
+ul.ulli{
+	color: MidnightBlue;
+}
+
+.oo{
+	background: #eee;
+	font-weight: bold;
+	list-style-type: square; 
+	color:tomato;
+}
+
+
+
+div.dragtarget{
+    font-size: 100%;
+    width:100px; 
+    height: 100px; 
+    margin: 15px; 
+    padding: 10px; 
+    background:green; 
+    border: 1px solid red;
+    float:left;
+}
+
+/* supplement */
+summary{
+	color: gold;
+}
+details>article{
+	border: 1px solid orange;
+	padding: 5px;
+}
+
+/****** for table of contents in JS ******/
+#toc>li>ul{
+	position: relative;
+	left: -20px;
+	color: snow;
+	display: none;
+}
+#toc>li>ul>li>a:hover{
+	color: blue;
+	background: #bbb;
+}
+
+/* <!-- scroll up button --> */
+/* #scroll-top {
+	width: 40px;
+	height: 40px;
+	border-radius:50%;
+	cursor: pointer;
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background: transparent;
+	/* display: none; */
+/*} */
+
+/* #scroll-top i {
+	display: inline-block;
+	color: #fff;
+	font-size: 2em;
+}
+
+#scroll-top:focus{
+	outline-style: none;
+}
+#scroll-top:hover{
+	border-color: white;
+	
+	background: snow;
+}
+  
+#scroll-top:hover i{
+	color: black;
+} */
+
+.gallery{
+	display:flex;
+	flex-wrap: wrap;
+	align-content: center;
+}
+
+.gallery>img, iframe, video{
+	width: 560px;
+	height: 315px;
+	/* padding: 5px; */
+	border: 2px solid snow;
+}
+
+.gallery>img:hover{
+	object-fit:contain;
+}
+
+.instance .gallery>img{
+	border: 2px solid black;
+}
+
+.gallery2{
+	display:flex;
+	flex-wrap: wrap;
+	align-content: center;
+}
+
+.gallery2>img{
+	width: 49%;
+	object-fit:contain;
+	border: 2px solid snow;
+}
+
+
+
